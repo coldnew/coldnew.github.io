@@ -1,0 +1,1 @@
+import{It as e,bn as t}from"./mermaid.core.lgmp7sGL.js";var n=t((t,n)=>{let o;return"sandbox"===n&&(o=e("#i"+t)),e("sandbox"===n?o.nodes()[0].contentDocument.body:"body").select(`[id="${t}"]`)},"getDiagramElement");export{n as t};
